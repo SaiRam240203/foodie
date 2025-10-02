@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Iceland&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="shortcut icon" href="/assets/favicon.jpg" type="image/x-icon">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-bar">
+
+                <a href="#" class="logo">Foodie.</a>
+                <div class="nav-items">
+                    <ul class="nav-links">
+                        <li><a class="nav-lis" href="#">Home</a></li>
+                        <li><a class="nav-lis" href="#third-section">Menu</a></li>
+                        <li><a class="nav-lis" href="#second-section">About</a></li>
+                        <li><a class="nav-lis" href="#footer">Contact</a></li>
+
+                    </ul>
+                    <div class="cart">
+                        <a href="#"><i class="fa-solid fa-bag-shopping" id="cart-bag"></i> <span
+                                class="circle">&nbsp;&nbsp;&nbsp;&nbsp;</span> <span class="number">0</span></a>
+                                
+                                
+                                
+                    </div>
+
+                    <div class="lines" id="hamburger-btn" ><a href="" ><i class="fa-solid fa-bars" id="line" ></i></a>
+                    
+                       
+
+                    </div>
+                     
+                    
+                </div>
+
+                <div class="signin">
+                    <button class="signin-btn">
+                        Sign In
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+       
+
+        <div class="cart-box">
+            <h2 class="shopping-cart"
+                style=" font-size: 30px; text-align: center; font-weight: 700; padding-top: 10px; ">
+                Shopping Cart</h2>
+            <span class="close"><i class="fa-solid fa-xmark"></i></span>
+
+            <div class="cart-items">
+
+            </div>
+            <div class="total">
+                
+                <h3 class="totalPrice" style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; ">
+                    Total: $00.00 </h3>
+
+            </div>
+            <div class="cart-total">
+                    <button class="close-btn">Close</button>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+
+        
+
+    </header>
+
+     <!-- this is for mobile screen -->
+        
+        <div class="line-items">
+                <ul class="mobile-nav-items" id="mobile-nav-items">
+                    <li><a href="#" class="mobile-nav-list">Home</a></li> <hr>
+                    <li><a href="#third-section" class="mobile-nav-list">Menu</a></li> <hr   style="margin-top: 70px;">
+                    <li><a href="#second-section" class="mobile-nav-list">About</a></li> <hr style="margin-top: 105px;">
+                    <li><a href="#footer" class="mobile-nav-list">Contact</a></li> <hr style="margin-top: 140px;">
+                </ul>
+        </div>
+     
+        <!-- this is the end of item used for mobile screen -->
+
+    <main>
+
+        <section>
+            <div class="hero">
+                <div class="hero-text">
+                    <h1
+                        style="width: 400px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 60px;">
+                        Enjoy Your Delicious <span style="color: #F2BD12;"> Food</span></h1>
+                    <p class="hero-para">Discover the best foods from over 1,000<br> restaurants and fast delivery to
+                        your doorstep</p>
+                    <button class="hero-btn">Order Now</button>
+                </div>
+                <div class="hero-image">
+                    <img src="/assets/delivery-boy.png" alt="Hero Image" height="auto" width="600px">
+                </div>
+            </div>
+        </section>
+        <br><br><br><br><br><br><br>
+        <section>
+            <div class="second-section" id="second-section">
+                <div class="headings">
+                    <h4 style="color: #F2BD12;font-size: 20px; font-family: 'Poppins', sans-serif; text-align: center;">
+                        Our Services</h4>
+                    <h2 style="font-size: 40px; font-family: 'Poppins', sans-serif; text-align: center;">How Does It
+                        Works?</h2>
+                    <div class="sodi">
+                        <div class="don" style="text-align: center;">
+                            <img src="/assets/easy-to-order.png" alt="Choose" height="100px" width="100px"><br><br>
+                            <h3 style="font-family: 'Poppins', sans-serif; font-size: 25px; ;">Easy To Order</h3>
+                            <p style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px;">You only
+                                need afew steps in ordering food.</p>
+                        </div>
+                        <div class="don" style="text-align: center;">
+                            <img src="/assets/fast-delivery.png" alt="Choose" height="100px" width="100px"><br><br>
+                            <h3 style="font-family: 'Poppins', sans-serif; font-size: 25px; ;">Fast Delivery</h3>
+                            <p style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px;">Delivey
+                                that is always ontime even faster</p>
+                        </div>
+                        <div class="don" style="text-align: center;">
+                            <img src="/assets/easy-to-order.png" alt="Choose" height="100px" width="100px"><br><br>
+                            <h3 style="font-family: 'Poppins', sans-serif; font-size: 25px; ;">Best Quality</h3>
+                            <p style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px;">Not only
+                                fast for us in quality is also number once.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <br><br><br><br><br><br><br>
+
+        <section>
+            <div class="third-section" id="third-section">
+                <div class="headings">
+                    <h4 style="color: #F2BD12;font-size: 20px; font-family: 'Poppins', sans-serif; text-align: center;">
+                        Our Menu</h4>
+                    <h2 style="font-size: 40px; font-family: 'Poppins', sans-serif; text-align: center;">Most Popular
+                    </h2>
+                </div>
+
+                <div class="listProduct">
+
+                    <div class="food-item" style="text-align: center;">
+                        <img src="/assets/burger.png" alt="burger" height="250px" width="250px">
+                        <h3
+                            style="font-family: 'Poppins', sans-serif; font-size: 25px; text-align: center; font-weight: 700; ">
+                            chicken Burger</h3>
+                        <div class="price"
+                            style="font-family: 'Poppins', sans-serif; font-size: 20px; text-align: center;   color: #F2BD12;">
+                            $9.67</div>    
+                        <button class="addCart">Add to Cart</button>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <br><br><br><br><br><br><br>
+
+        <section>
+
+            <div class="fourth-section">
+                <img src="/assets/delivery-boy-with-phone.png" alt="delivery-boy" height="650" width="600px"
+                    style="margin-left: 40px;">
+
+                <div class="right-side-content">
+                    <h4 style="color: #F2BD12;font-size: 20px; font-family: 'Poppins', sans-serif; text-align: center;">
+                        Our Reviews</h4>
+                    <h2 style="font-size: 40px; font-family: 'Poppins', sans-serif; text-align: center;">Whay They Say?
+                    </h2>
+
+                    <div class="Reviews">
+
+
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="R-1">
+                                        <div class="p-h">
+                                            <img src="/assets/profile1.jpeg" alt="profile1" height="50px" width="60px"
+                                                style="border-radius: 50%;">
+                                            <div class="php">
+                                                <h3
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; ">
+                                                    Guy Hawkins</h3>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <br><br>
+                                                <p
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px; text-align: justify; width: 500px; overflow:auto  ;">
+                                                    "The food was delicious and arrived quickly. The delivery person was
+                                                    friendly
+                                                    and
+                                                    professional. I will definitely be ordering from Foodie again!.I
+                                                    highly
+                                                    recommend
+                                                    Foodie to anyone looking for a convenient and tasty meal option."
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="R-2">
+                                        <div class="p-h">
+                                            <img src="/assets/profile2.jpeg" alt="profile1" height="50px" width="60px"
+                                                style="border-radius: 50%;">
+                                            <div class="php">
+                                                <h3
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; ">
+                                                    Gwin Alina</h3>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <br><br>
+                                                <p
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px; text-align: justify; width: 500px;">
+                                                    "I had a great experience with Foodie. The app was easy to use and
+                                                    the food was
+                                                    delicious. I will definitely be using Foodie again in the future."
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="R-3">
+                                        <div class="p-h">
+                                            <img src="/assets/profile3.jpeg" alt="profile1" height="50px" width="60px"
+                                                style="border-radius: 50%;">
+                                            <div class="php">
+                                                <h3
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; ">
+                                                    Wanda</h3>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <i class="fa-solid fa-star" style="color: #F2BD12;"></i>
+                                                <br><br>
+                                                <p
+                                                    style="font-family: 'Poppins', sans-serif; font-size: 15px; padding-top: 8px; text-align: justify; width: 500px;">
+                                                    "Foodie exceeded my expectations! The food was fresh and flavorful,
+                                                    and
+                                                    the
+                                                    delivery
+                                                    was incredibly fast.I will definitely be using Foodie again and
+                                                    recommending it
+                                                    to my friends and
+                                                    family."
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btn">
+                                <div class="prev-button"><i class="fa-solid fa-arrow-left"></i></div>
+                                <div class="next-button"><i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+
+        <section>
+
+            <div class="fifth-section">
+                <img src="/assets/mobile-app.png" alt="mobile-app" height="600px">
+
+                <div class="headings">
+                    <h4 style="color: #F2BD12;font-size: 20px; font-family: 'Poppins', sans-serif; text-align: start;">
+                        OUR APPLICATION</h4>
+                    <h2 style="font-size: 50px; font-family: 'Poppins', sans-serif; text-align: start;">Simple Way To
+                        Order Your Food
+                    </h2>
+                    <p
+                        style="font-size: 20px; font-family: 'poppins', sans-serif; width: 450px; color: grey; text-align: start;">
+                        Discover you food wherever and whenever and get your food delivery quickly</p>
+                    <button class="app-btn">Get The App</button>
+                </div>
+
+
+            </div>
+
+        </section>
+        
+
+
+        <section>
+            <div class="sixth-section">
+                <div class="subscribe-headings">
+                    <h4 style="color: #F2BD12;font-size: 20px; font-family: 'Poppins', sans-serif; text-align: center;">
+                        Subscribe Our</h4>
+                    <h2 class="subscribe" style="font-size: 40px; text-align: center;">Subscribe To Our NewsLetter</h2>
+                    <p
+                        style="font-size: 20px; font-family: 'poppins', sans-serif; width: 600px; color: grey; text-align:center;margin-top: 50px;">
+                        We recommend you to subscribe our NewsPaper, drop your email below to get daily update about us.
+                    </p>
+
+                    <br><br><br>
+                    <div class="type-cont">
+                        <form action="https://api.web3forms.com/submit" method="POST" class="Cont" >
+                            <input type="hidden" name="access_key" value="b6cef308-ce04-4228-b282-2673ef791e5c">
+                            <input type="email" class="email-input"  placeholder="Enter Your Email"   required>
+                            <input type="text" class="message-input" placeholder="Enter Your Message" required>
+                            <button class="subscribe-btn" type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="footer" id="footer">
+            <div class="footer-content">
+                <div class="footer-section-about">
+                    <h1 class="logo-text">Foodie.</h1>
+                    <p>Foodie is a food delivery service that connects customers with local restaurants. We offer a
+                        wide
+                        variety of cuisines and dishes to choose from, and our delivery service is fast and reliable.
+                    </p>
+                    <div class="contact">
+                        <span><i class="fa fa-phone"></i> &nbsp; 123-456-789</span>
+                        <span><i class="fa fa-envelope"></i> &nbsp;</span>
+                    </div>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-facebook-f" style="color: #3b5998;"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram" style="color: #e4405f;"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter" style="color: #1DA1F2;"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube" style="color:#FF0000 ;"></i></a>
+                    </div>
+                </div>
+    </footer>
+
+    
+
+
+    <script defer src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</body>
+
+</html>
